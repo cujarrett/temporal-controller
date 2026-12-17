@@ -6,7 +6,7 @@ require (
 	github.com/onsi/ginkgo/v2 v2.36.0
 	github.com/onsi/gomega v1.45.0
 	github.com/spiffe/go-spiffe/v2 v2.10.0
-	go.temporal.io/api v1.64.4
+	go.temporal.io/api v1.64.5
 	go.temporal.io/cloud-sdk v0.24.0
 	go.temporal.io/sdk v1.53.0
 	google.golang.org/grpc v1.85.1
