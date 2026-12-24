@@ -1,5 +1,14 @@
 {
   "extends": ["github>cujarrett/homelab//.github/renovate-shared"],
+  "packageRules": [
+    {
+      "description": "controller-runtime builds against one Kubernetes minor. Its own update brings the matching k8s.io versions, so these never move to a new minor alone. Patches still arrive.",
+      "matchManagers": ["gomod"],
+      "matchPackageNames": ["k8s.io/api", "k8s.io/apimachinery", "k8s.io/client-go"],
+      "matchUpdateTypes": ["minor"],
+      "enabled": false
+    }
+  ],
   "customManagers": [
     {
       "customType": "regex",
