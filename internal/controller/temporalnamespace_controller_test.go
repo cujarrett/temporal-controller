@@ -14,8 +14,8 @@ import (
 	ctrl "sigs.k8s.io/controller-runtime"
 	"sigs.k8s.io/controller-runtime/pkg/client"
 
-	temporalv1alpha1 "github.com/cujarrett/temporal-controller/api/v1alpha1"
-	"github.com/cujarrett/temporal-controller/internal/temporal"
+	temporalv1alpha1 "github.com/cujarrett/temporal-namespace-controller/api/v1alpha1"
+	"github.com/cujarrett/temporal-namespace-controller/internal/temporal"
 )
 
 // testNamespace is the Kubernetes namespace every test object lives in.

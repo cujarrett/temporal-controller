@@ -80,8 +80,8 @@ jobs:
       attestations: write
     uses: cujarrett/homelab/.github/workflows/build-image.yml@main
     with:
-      image: ghcr.io/cujarrett/temporal-controller
+      image: ghcr.io/cujarrett/temporal-namespace-controller
       tags: |
-        ghcr.io/cujarrett/temporal-controller:main
-        ghcr.io/cujarrett/temporal-controller:sha-${{ github.sha }}
-      cache-scope: temporal-controller
+        ghcr.io/cujarrett/temporal-namespace-controller:main
+        ghcr.io/cujarrett/temporal-namespace-controller:sha-${{ github.sha }}
+      cache-scope: temporal-namespace-controller

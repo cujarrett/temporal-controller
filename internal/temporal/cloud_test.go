@@ -158,7 +158,7 @@ func testCA(t *testing.T) []byte {
 	}
 	tmpl := &x509.Certificate{
 		SerialNumber:          big.NewInt(1),
-		Subject:               pkix.Name{CommonName: "temporal-controller-test-ca"},
+		Subject:               pkix.Name{CommonName: "temporal-namespace-controller-test-ca"},
 		NotBefore:             time.Now().Add(-time.Hour),
 		NotAfter:              time.Now().Add(24 * time.Hour),
 		IsCA:                  true,

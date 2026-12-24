@@ -2,7 +2,7 @@
   <img src=".github/logo.png" alt="The Go gopher hugging Ziggy, Temporal's tardigrade" width="700">
 </p>
 
-<h1 align="center">temporal-controller</h1>
+<h1 align="center">temporal-namespace-controller</h1>
 
 <p align="center">
   Temporal namespaces as Kubernetes resources.<br>
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/cujarrett/temporal-controller/actions/workflows/ci.yml"><img src="https://github.com/cujarrett/temporal-controller/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/cujarrett/temporal-namespace-controller/actions/workflows/ci.yml"><img src="https://github.com/cujarrett/temporal-namespace-controller/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 </p>
 
 ```yaml

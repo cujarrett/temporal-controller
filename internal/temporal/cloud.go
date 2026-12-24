@@ -18,7 +18,7 @@ import (
 
 // cloudOwnerPrefix starts the description that records a Temporal Cloud namespace's owner.
 // Tags would be cleaner, but only account owners and admins can set them.
-const cloudOwnerPrefix = "temporal-controller owner: "
+const cloudOwnerPrefix = "temporal-namespace-controller owner: "
 
 // cloudRegion is where every namespace runs. It is fixed once a namespace exists.
 const cloudRegion = "aws-us-east-1"

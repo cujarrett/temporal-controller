@@ -15,8 +15,8 @@ import (
 	"sigs.k8s.io/controller-runtime/pkg/client"
 	metricsserver "sigs.k8s.io/controller-runtime/pkg/metrics/server"
 
-	temporalv1alpha1 "github.com/cujarrett/temporal-controller/api/v1alpha1"
-	"github.com/cujarrett/temporal-controller/internal/temporal"
+	temporalv1alpha1 "github.com/cujarrett/temporal-namespace-controller/api/v1alpha1"
+	"github.com/cujarrett/temporal-namespace-controller/internal/temporal"
 )
 
 // Runs the real manager against a real Temporal server.

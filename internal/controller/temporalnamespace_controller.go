@@ -16,8 +16,8 @@ import (
 	"sigs.k8s.io/controller-runtime/pkg/client"
 	"sigs.k8s.io/controller-runtime/pkg/controller/controllerutil"
 
-	temporalv1alpha1 "github.com/cujarrett/temporal-controller/api/v1alpha1"
-	"github.com/cujarrett/temporal-controller/internal/temporal"
+	temporalv1alpha1 "github.com/cujarrett/temporal-namespace-controller/api/v1alpha1"
+	"github.com/cujarrett/temporal-namespace-controller/internal/temporal"
 )
 
 const (
@@ -225,7 +225,7 @@ func drifted(got, want temporal.Namespace) bool {
 
 func ownerName(owner string) string {
 	if owner == "" {
-		return "something outside temporal-controller"
+		return "something outside temporal-namespace-controller"
 	}
 	return owner
 }

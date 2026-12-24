@@ -14,16 +14,16 @@ import (
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
 
-	"github.com/cujarrett/temporal-controller/test/utils"
+	"github.com/cujarrett/temporal-namespace-controller/test/utils"
 )
 
-const namespace = "temporal-controller-system"
+const namespace = "temporal-namespace-controller-system"
 
-const serviceAccountName = "temporal-controller-controller-manager"
+const serviceAccountName = "temporal-namespace-controller-manager"
 
-const metricsServiceName = "temporal-controller-controller-manager-metrics-service"
+const metricsServiceName = "temporal-namespace-controller-manager-metrics-service"
 
-const metricsRoleBindingName = "temporal-controller-metrics-binding"
+const metricsRoleBindingName = "temporal-namespace-metrics-binding"
 
 var _ = Describe("Manager", Ordered, func() {
 	var controllerPodName string
@@ -149,7 +149,7 @@ var _ = Describe("Manager", Ordered, func() {
 		It("should ensure the metrics endpoint is serving metrics", func() {
 			By("creating a ClusterRoleBinding for the service account to allow access to metrics")
 			cmd := exec.Command("kubectl", "create", "clusterrolebinding", metricsRoleBindingName,
-				"--clusterrole=temporal-controller-metrics-reader",
+				"--clusterrole=temporal-namespace-metrics-reader",
 				fmt.Sprintf("--serviceaccount=%s:%s", namespace, serviceAccountName),
 			)
 			_, err := utils.Run(cmd)

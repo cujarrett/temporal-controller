@@ -6,8 +6,8 @@ cliVersion: 4.16.0
 domain: local.lab
 layout:
 - go.kubebuilder.io/v4
-projectName: temporal-controller
-repo: github.com/cujarrett/temporal-controller
+projectName: temporal-namespace-controller
+repo: github.com/cujarrett/temporal-namespace-controller
 resources:
 - api:
     crdVersion: v1
@@ -16,6 +16,6 @@ resources:
   domain: local.lab
   group: temporal
   kind: TemporalNamespace
-  path: github.com/cujarrett/temporal-controller/api/v1alpha1
+  path: github.com/cujarrett/temporal-namespace-controller/api/v1alpha1
   version: v1alpha1
 version: "3"

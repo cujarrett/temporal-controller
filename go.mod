@@ -1,4 +1,4 @@
-module github.com/cujarrett/temporal-controller
+module github.com/cujarrett/temporal-namespace-controller
 
 go 1.27.0
 

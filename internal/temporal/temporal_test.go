@@ -21,7 +21,7 @@ func TestAgainstServer(t *testing.T) {
 	}
 	defer c.Close()
 	ctx := context.Background()
-	name := fmt.Sprintf("temporal-controller-test-%d", time.Now().UnixNano())
+	name := fmt.Sprintf("temporal-namespace-controller-test-%d", time.Now().UnixNano())
 
 	if got, err := c.Describe(ctx, name); err != nil || got != nil {
 		t.Fatalf("Describe before Register = %v, %v, want nil, nil", got, err)

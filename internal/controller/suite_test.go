@@ -16,7 +16,7 @@ import (
 	logf "sigs.k8s.io/controller-runtime/pkg/log"
 	"sigs.k8s.io/controller-runtime/pkg/log/zap"
 
-	temporalv1alpha1 "github.com/cujarrett/temporal-controller/api/v1alpha1"
+	temporalv1alpha1 "github.com/cujarrett/temporal-namespace-controller/api/v1alpha1"
 	// +kubebuilder:scaffold:imports
 )
 

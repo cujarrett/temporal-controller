@@ -12,12 +12,12 @@ import (
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
 
-	"github.com/cujarrett/temporal-controller/test/utils"
+	"github.com/cujarrett/temporal-namespace-controller/test/utils"
 )
 
 var (
 	// managerImage is the manager image to be built and loaded for testing.
-	managerImage = "example.com/temporal-controller:v0.0.1"
+	managerImage = "example.com/temporal-namespace-controller:v0.0.1"
 	// shouldCleanupCertManager tracks whether CertManager was installed by this suite.
 	shouldCleanupCertManager = false
 )
@@ -27,7 +27,7 @@ var (
 // CERT_MANAGER_INSTALL_SKIP=true: skip installing cert-manager.
 func TestE2E(t *testing.T) {
 	RegisterFailHandler(Fail)
-	_, _ = fmt.Fprintf(GinkgoWriter, "Starting temporal-controller e2e test suite\n")
+	_, _ = fmt.Fprintf(GinkgoWriter, "Starting temporal-namespace-controller e2e test suite\n")
 	RunSpecs(t, "e2e suite")
 }
 

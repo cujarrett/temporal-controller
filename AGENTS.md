@@ -1,4 +1,4 @@
-# temporal-controller
+# temporal-namespace-controller
 
 ## Rules
 

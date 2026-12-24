@@ -20,9 +20,9 @@ import (
 	metricsserver "sigs.k8s.io/controller-runtime/pkg/metrics/server"
 	"sigs.k8s.io/controller-runtime/pkg/webhook"
 
-	temporalv1alpha1 "github.com/cujarrett/temporal-controller/api/v1alpha1"
-	"github.com/cujarrett/temporal-controller/internal/controller"
-	"github.com/cujarrett/temporal-controller/internal/temporal"
+	temporalv1alpha1 "github.com/cujarrett/temporal-namespace-controller/api/v1alpha1"
+	"github.com/cujarrett/temporal-namespace-controller/internal/controller"
+	"github.com/cujarrett/temporal-namespace-controller/internal/temporal"
 	// +kubebuilder:scaffold:imports
 )
 
@@ -196,7 +196,7 @@ func main() {
 		Scheme:      mgr.GetScheme(),
 		Temporal:    temporalClient,
 		PublicCloud: publicCloud,
-		Recorder:    mgr.GetEventRecorder("temporal-controller"),
+		Recorder:    mgr.GetEventRecorder("temporal-namespace-controller"),
 	}).SetupWithManager(mgr); err != nil {
 		setupLog.Error(err, "Failed to create controller", "controller", "temporalnamespace")
 		os.Exit(1)
