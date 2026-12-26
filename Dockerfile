@@ -23,7 +23,7 @@ COPY . .
 # by leaving it empty we can ensure that the container and binary shipped on it will have the same platform.
 RUN CGO_ENABLED=0 GOOS=${TARGETOS:-linux} GOARCH=${TARGETARCH} go build -a -o manager cmd/main.go
 
-FROM ghcr.io/cujarrett/base-distroless:static-debian13@sha256:f2fd084f306b6ae1b1930c53af12847bf80053da1aa479b993d128ec078b74ff
+FROM ghcr.io/cujarrett/base-distroless:static-debian13@sha256:78125f41a36490120907e7b9ef197cc6f8ec24ddf5136f9d03b652a94b7574ed
 WORKDIR /
 COPY --from=builder /workspace/manager .
 USER 65532:65532
